@@ -61,19 +61,24 @@ EXTRA_DIST = \
     lib.test/fileutils_full.sh \
     lib.test/strutils.exp \
     pgrep.test/pgrep.exp \
+    pidof.test/pidof.exp \
     pkill.test/pkill.exp \
     pmap.test/pmap.exp \
     ps.test/ps_hugetlb.exp \
     ps.test/ps_output.exp \
     ps.test/ps_personality.exp \
     ps.test/ps_sched_batch.exp \
+    pwait.test/pwait.exp \
     pwdx.test/pwdx.exp \
     slabtop.test/slabtop.exp \
+    skill.test/skill.exp \
     uptime.test/uptime.exp \
     vmstat.test/vmstat.exp \
     w.test/w.exp
 if !CYGWIN
 EXTRA_DIST += \
-    slabtop.test/slabtop.exp \
-    sysctl.test/sysctl_read.exp
+    sysctl.test/sysctl_read.exp \
+    sysctl.test/sysctl_write.exp \
+    sysctl_glob_test.conf \
+    sysctl_slash_test.conf
 endif
